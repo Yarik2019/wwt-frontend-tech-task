@@ -1,0 +1,405 @@
+{
+	"filterItems": [
+		{
+			"id": "PRELIMINARY_FILTER",
+			"name": "Preliminary filter",
+			"type": "OPTION",
+			"options": [
+				{
+					"id": "distance-to-the-center-1-km",
+					"name": "Distance to the center 1 km"
+				},
+				{
+					"id": "distance-to-the-center-3-km",
+					"name": "Distance to the center 3 km"
+				},
+				{
+					"id": "guest-rating-9",
+					"name": "Guest rating 9+"
+				},
+				{
+					"id": "5-stars",
+					"name": "5 stars"
+				},
+				{
+					"id": "hotels",
+					"name": "Hotels"
+				},
+				{
+					"id": "breakfast-is-included",
+					"name": "Breakfast is included"
+				}
+			]
+		},
+		{
+			"id": "POPULAR_FILTERS",
+			"name": "Popular filters",
+			"type": "OPTION",
+			"options": [
+				{
+					"id": "5-stars",
+					"name": "5 stars"
+				},
+				{
+					"id": "4-stars",
+					"name": "4 stars"
+				},
+				{
+					"id": "breakfast-is-included",
+					"name": "Breakfast is included"
+				},
+				{
+					"id": "distance-to-the-center-3-km",
+					"name": "Distance to the center 3 km"
+				},
+				{
+					"id": "free-booking",
+					"name": "Free booking"
+				},
+				{
+					"id": "guest-rating-8",
+					"name": "Guest rating 8+"
+				}
+			]
+		},
+		{
+			"id": "ACCOMMODATION_AMENITIES",
+			"name": "Amenities of the accommodation facility",
+			"type": "OPTION",
+			"options": [
+				{
+					"id": "transfer-to-from-the-hotel",
+					"name": "Transfer to/from the hotel"
+				},
+				{
+					"id": "round-the-clock-reception",
+					"name": "Round-the-clock reception"
+				},
+				{
+					"id": "early-check-in",
+					"name": "Early check-in"
+				},
+				{
+					"id": "late-check-in",
+					"name": "Late check-in"
+				},
+				{
+					"id": "pets-are-allowed",
+					"name": "Pets are allowed"
+				},
+				{
+					"id": "parking",
+					"name": "Parking"
+				},
+				{
+					"id": "breakfast-included",
+					"name": "Breakfast included"
+				},
+				{
+					"id": "restaurant",
+					"name": "Restaurant"
+				},
+				{
+					"id": "swimming-pool",
+					"name": "Swimming pool"
+				},
+				{
+					"id": "spa-center-sauna",
+					"name": "Spa center/sauna"
+				},
+				{
+					"id": "gym-fitness-room",
+					"name": "Gym/fitness room"
+				},
+				{
+					"id": "conference-rooms",
+					"name": "Conference rooms"
+				},
+				{
+					"id": "smoking-area",
+					"name": "Smoking area"
+				},
+				{
+					"id": "children-s-playground",
+					"name": "Children's playground"
+				},
+				{
+					"id": "internet",
+					"name": "Internet"
+				},
+				{
+					"id": "security",
+					"name": "Security"
+				},
+				{
+					"id": "lift",
+					"name": "Lift"
+				},
+				{
+					"id": "eco-responsibility",
+					"name": "Eco-responsibility"
+				}
+			]
+		},
+		{
+			"id": "ACCESSIBILITY_AMENITIES",
+			"name": "Amenities for people with disabilities",
+			"type": "OPTION",
+			"options": [
+				{
+					"id": "entrance-without-steps",
+					"name": "Entrance without steps"
+				},
+				{
+					"id": "entrance-81-cm-wide",
+					"name": "Entrance 81 cm wide"
+				},
+				{
+					"id": "parking",
+					"name": "Parking"
+				},
+				{
+					"id": "availability-of-a-ramp",
+					"name": "Availability of a ramp"
+				},
+				{
+					"id": "lift",
+					"name": "Lift"
+				},
+				{
+					"id": "handrails",
+					"name": "Handrails"
+				}
+			]
+		},
+		{
+			"id": "ROOM_FACILITIES",
+			"name": "Room facilities",
+			"type": "OPTION",
+			"options": [
+				{
+					"id": "bath",
+					"name": "Bath"
+				},
+				{
+					"id": "shower",
+					"name": "Shower"
+				},
+				{
+					"id": "coffee-machine",
+					"name": "Coffee machine"
+				},
+				{
+					"id": "kettle",
+					"name": "Kettle"
+				},
+				{
+					"id": "fridge",
+					"name": "Fridge"
+				},
+				{
+					"id": "kitchen",
+					"name": "Kitchen"
+				},
+				{
+					"id": "air-conditioning",
+					"name": "Air Conditioning"
+				},
+				{
+					"id": "iron",
+					"name": "Iron"
+				},
+				{
+					"id": "internet",
+					"name": "Internet"
+				},
+				{
+					"id": "workplace",
+					"name": "Workplace"
+				},
+				{
+					"id": "underfloor-heating",
+					"name": "Underfloor heating"
+				},
+				{
+					"id": "pets-allowed",
+					"name": "Pets allowed"
+				},
+				{
+					"id": "baby-bed",
+					"name": "Baby bed"
+				},
+				{
+					"id": "balcony",
+					"name": "Balcony"
+				}
+			]
+		},
+		{
+			"id": "ACCESSIBILITY_ROOM_FACILITIES",
+			"name": "Room facilities for people with disabilities",
+			"type": "OPTION",
+			"options": [
+				{
+					"id": "main-door-entrance-width-81-cm",
+					"name": "Main door entrance width 81 cm"
+				},
+				{
+					"id": "interior-door-width-81-cm",
+					"name": "Interior door width 81 cm"
+				},
+				{
+					"id": "absence-of-steps",
+					"name": "Absence of steps"
+				},
+				{
+					"id": "handrail-near-the-toilet",
+					"name": "Handrail near the toilet"
+				},
+				{
+					"id": "handrail-in-the-shower",
+					"name": "Handrail in the shower"
+				},
+				{
+					"id": "bath-shower-chair",
+					"name": "Bath/shower chair"
+				},
+				{
+					"id": "barrier-free-shower",
+					"name": "Barrier-free shower"
+				},
+				{
+					"id": "low-washbasin",
+					"name": "Low washbasin"
+				},
+				{
+					"id": "high-toilet-bowl",
+					"name": "High toilet bowl"
+				},
+				{
+					"id": "instructions-in-braille",
+					"name": "Instructions in Braille"
+				},
+				{
+					"id": "emergency-cord-in-the-bathroom",
+					"name": "Emergency cord in the bathroom"
+				},
+				{
+					"id": "emergency-cord-by-the-bedside",
+					"name": "Emergency cord by the bedside"
+				}
+			]
+		},
+		{
+			"id": "NUTRITION",
+			"name": "Nutrition",
+			"type": "OPTION",
+			"options": [
+				{
+					"id": "room-without-meals",
+					"name": "Room without meals"
+				},
+				{
+					"id": "breakfast-included",
+					"name": "Breakfast included"
+				},
+				{
+					"id": "breakfast-and-dinner",
+					"name": "Breakfast and dinner"
+				},
+				{
+					"id": "breakfast-lunch-dinner",
+					"name": "Breakfast, lunch, dinner"
+				},
+				{
+					"id": "all-inclusive",
+					"name": "All inclusive"
+				},
+				{
+					"id": "ultra-all-inclusive",
+					"name": "Ultra all inclusive"
+				}
+			]
+		},
+		{
+			"id": "CANCELLATION_POLICY",
+			"name": "Reservation cancellation policy",
+			"type": "OPTION",
+			"options": [
+				{
+					"id": "free-cancellation-before-check-in",
+					"name": "Free cancellation before check-in"
+				},
+				{
+					"id": "free-cancellation-up-to-3-days-before-check-in",
+					"name": "Free cancellation up to 3 days before check-in"
+				},
+				{
+					"id": "free-cancellation-one-week-before-check-in",
+					"name": "Free cancellation one week before check-in"
+				},
+				{
+					"id": "no-possibility-of-cancellation",
+					"name": "No possibility of cancellation"
+				}
+			]
+		},
+		{
+			"id": "PREPAYMENT",
+			"name": "Prepayment",
+			"type": "OPTION",
+			"options": [
+				{
+					"id": "booking-without-a-credit-card",
+					"name": "Booking without a credit card"
+				},
+				{
+					"id": "booking-without-prepayment",
+					"name": "Booking without prepayment"
+				},
+				{
+					"id": "partial-prepayment",
+					"name": "Partial prepayment"
+				},
+				{
+					"id": "full-prepayment",
+					"name": "Full prepayment"
+				}
+			]
+		},
+		{
+			"id": "PAYMENT_FORM",
+			"name": "Form of payment",
+			"type": "OPTION",
+			"options": [
+				{
+					"id": "payment-in-cash",
+					"name": "Payment in cash"
+				},
+				{
+					"id": "payment-by-card",
+					"name": "Payment by card"
+				}
+			]
+		},
+		{
+			"id": "SPECIAL_OFFERS",
+			"name": "Special offers and discounts",
+			"type": "OPTION",
+			"options": [
+				{
+					"id": "discounts-of-50",
+					"name": "Discounts of 50%"
+				},
+				{
+					"id": "hot-offers",
+					"name": "Hot offers"
+				},
+				{
+					"id": "cheap-options-for-relocation",
+					"name": "Cheap options for relocation"
+				}
+			]
+		}
+	]
+}

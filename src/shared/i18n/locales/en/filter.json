@@ -1,0 +1,15 @@
+{
+	"open": "Filters",
+	"title": "Filter",
+	"apply": "Apply",
+	"close": "Close",
+	"loading": "Loading filters…",
+	"error": "Could not load filters",
+	"selected": "Selected filters",
+	"confirm": {
+		"title": "Do you want to apply new filter",
+		"apply": "Apply new filter",
+		"cancel": "Use old filter"
+	},
+	"clearAll": "Clear all parameters"
+}
